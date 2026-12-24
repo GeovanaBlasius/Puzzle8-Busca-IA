@@ -28,3 +28,18 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+# --- Java / IntelliJ (gerados automaticamente, não versionar) ---
+*.class
+out/
+target/
+bin/
+.idea/
+*.iml
+
+# --- Outros editores / sistema ---
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
